@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kdam Keyboard privacy policy</title>
-<meta name="description" content="Kdam Keyboard collects nothing: what you type, and what the keyboard learns from it, never leaves your phone.">
+<meta name="description" content="Kdam Keyboard collects nothing: what you type, and what the keyboard learns from it, never leaves your phone or your Mac.">
 <style>
   :root {
     --bg: #ffffff;
@@ -48,12 +48,12 @@
 <body>
 <main>
 <h1>Kdam Keyboard privacy policy</h1>
-<p class="updated">Last updated: 12 November 2026</p>
+<p class="updated">Last updated: 27 November 2026</p>
 
 <h2>Summary</h2>
-<p>Kdam Keyboard collects nothing: what you type, and what the keyboard learns from it, never leaves your phone. This policy covers the Kdam Keyboard app and its keyboard on Android and on iPhone.</p>
+<p>Kdam Keyboard collects nothing: what you type, and what the keyboard learns from it, never leaves your phone. This policy covers the Kdam Keyboard app and its keyboard on Android and on iPhone, and Kdam for Mac, its input method for macOS (where "your phone" below reads "your Mac").</p>
 <ul>
-  <li><strong>No network.</strong> On Android the app has no internet permission at all. On iPhone the keyboard never asks for Full Access, so iOS gives it no network.</li>
+  <li><strong>No network.</strong> On Android the app has no internet permission at all. On iPhone the keyboard never asks for Full Access, so iOS gives it no network. Kdam for Mac contains no code that connects to a network.</li>
   <li><strong>Learning stays on the phone.</strong> To suggest your own words first, the keyboard remembers the words you pick from its suggestion bar. That record stays on your phone, is excluded from backups, and you can delete it at any time.</li>
   <li><strong>No ads, analytics, accounts or tracking</strong>, and nothing is sold or shared with anyone.</li>
 </ul>
@@ -75,7 +75,7 @@
   </tbody>
 </table>
 </div>
-<p>On Android these are private app files (SharedPreferences). On iPhone they are files in the keyboard's own container, which the app itself cannot read without Full Access.</p>
+<p>On Android these are private app files (SharedPreferences). On iPhone they are files in the keyboard's own container, which the app itself cannot read without Full Access. On Mac they are files in your user folder, <code>~/Library/Application Support/akshara.kdam.inputmethod.Kdam/</code>, and its settings in <code>~/Library/Preferences/akshara.kdam.inputmethod.Kdam.plist</code>.</p>
 
 <h2>What it never does</h2>
 <ul>
@@ -93,16 +93,17 @@
   <li><strong>Email and web addresses:</strong> completions from the keyboard's own word lists and common domains (gmail.com), but nothing is learned, so an address you type never comes back as a suggestion elsewhere.</li>
   <li><strong>Fields that ask for no suggestions</strong> (as some apps do): no suggestions, and nothing learned. Romanized Khmer still shows its Khmer spellings there, because that is how it types.</li>
   <li><strong>Private fields on Android</strong> (incognito tabs, private chats that ask keyboards not to learn): suggestions still show, but nothing is learned.</li>
-  <li><strong>Pause learning on iPhone:</strong> iOS doesn't tell keyboards about private browsing, so the keyboard's settings have a Pause learning switch. While it's on, nothing is learned anywhere.</li>
+  <li><strong>Pause learning on iPhone and Mac:</strong> iOS and macOS don't tell keyboards about private browsing, so the keyboard's settings have a Pause learning switch. While it's on, nothing is learned anywhere.</li>
 </ul>
 
 <h2>Your choices</h2>
 <p>You can see, delete or never create everything the keyboard keeps.</p>
 <ul>
-  <li><strong>My words</strong> lists the words the keyboard learned and your shortcuts; delete any one of them there. On Android it opens from the app's setup screen; on iPhone, from ⚙︎ on the keyboard's suggestion bar.</li>
-  <li><strong>Clear learned words</strong> deletes all of the learned words, word pairs, added words, shortcuts and recent emoji at once, and the running keyboard forgets them immediately. It is on the setup screen (Android) and under ⚙︎ in the keyboard (iPhone).</li>
-  <li><strong>Uninstalling</strong> the app deletes everything it kept, settings included.</li>
-  <li><strong>No backups or transfers.</strong> The app's data is excluded from Android's cloud backup and device-to-device transfer, and the iPhone keyboard's files are excluded from iCloud and computer backups. A new phone starts with nothing learned.</li>
+  <li><strong>My words</strong> lists the words the keyboard learned and your shortcuts; delete any one of them there. On Android it opens from the app's setup screen; on iPhone, from ⚙︎ on the keyboard's suggestion bar; on Mac, from Settings… in the input menu.</li>
+  <li><strong>Clear learned words</strong> deletes all of the learned words, word pairs, added words, shortcuts and recent emoji at once, and the running keyboard forgets them immediately. It is on the setup screen (Android), under ⚙︎ in the keyboard (iPhone) and in Settings… in the input menu (Mac).</li>
+  <li><strong>Uninstalling</strong> the app deletes everything it kept, settings included. On Mac, delete the folder and file named above as well (<a href="mac.html">how to uninstall</a>).</li>
+  <li><strong>Exporting My words</strong> (Android and Mac) writes a text file only where you choose to save it, through the system's own file dialog; importing reads only the file you pick. Nothing else is read or written.</li>
+  <li><strong>No backups or transfers.</strong> The app's data is excluded from Android's cloud backup and device-to-device transfer, the iPhone keyboard's files are excluded from iCloud and computer backups, and Kdam for Mac's learned words from Time Machine. A new phone or Mac starts with nothing learned.</li>
   <li><strong>Block offensive words</strong> is on by default: listed offensive words are never suggested. You can turn it off; you can always type any word yourself.</li>
 </ul>
 
@@ -111,6 +112,7 @@
 <ul>
   <li><strong>Android:</strong> the app requests no runtime permissions, and its manifest removes internet and network-state access even if a library asks for them; without the internet permission, Android blocks every network connection from the app. The only other entry is one AndroidX adds for the app's own internal messages.</li>
   <li><strong>iPhone:</strong> the keyboard never asks for Full Access. Without it, iOS gives a keyboard no network and no shared storage with its app. Leave "Allow Full Access" off: Kdam Keyboard doesn't need it.</li>
+  <li><strong>Mac:</strong> Kdam for Mac asks for no permissions. Before each release its installer is sent to Apple to be checked for malware (notarization); that is the app itself, never anything you type.</li>
   <li><strong>The system's warning.</strong> When you turn on any keyboard that isn't the phone maker's, Android warns that it could collect what you type, and iOS says the same of keyboards given Full Access. Kdam Keyboard can't send anything anywhere, so nothing it sees can leave your phone.</li>
 </ul>
 
@@ -121,7 +123,7 @@
   <li><strong>Contact.</strong> Questions about this policy or your privacy: <a href="mailto:kdam.kb@proton.me">kdam.kb@proton.me</a>.</li>
 </ul>
 
-<footer>Kdam Keyboard (akshara.kdam.keyboard, on Android and iPhone). Help and contact: <a href="support.html">Support</a>.</footer>
+<footer>Kdam Keyboard (akshara.kdam.keyboard, on Android and iPhone) and <a href="mac.html">Kdam for Mac</a>. Help and contact: <a href="support.html">Support</a>.</footer>
 </main>
 </body>
 </html>
